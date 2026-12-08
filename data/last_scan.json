@@ -1,5 +1,11 @@
 [
     {
+        "title": "Seleção de Alunos Regulares dos Cursos de Mestrado e Doutorado do Programa de Pós-Graduação em Engenharias Elétrica e de Computação da UFBA para o Semestre 2027.1 – Resultado Preliminar",
+        "id": 273,
+        "url": "http://www.ppgee.eng.ufba.br/main.php?page=noticia&id=273",
+        "date": "2026-12-07T00:00:00"
+    },
+    {
         "title": "Edital de Seleção para Alunos Regulares de Mestrado e Doutorado Stricto Sensu 2027.1 [ATUALIZADO]",
         "id": 270,
         "url": "http://www.ppgee.eng.ufba.br/main.php?page=noticia&id=270",
@@ -22,11 +28,5 @@
         "id": 269,
         "url": "http://www.ppgee.eng.ufba.br/main.php?page=noticia&id=269",
         "date": "2026-09-01T00:00:00"
-    },
-    {
-        "title": "Sessão de Defesa da Tese e Doutorado No. 65 do PPGEEC - Aplicação da EMD e VMD Associadas ao Operador de Energia Teager na Localização de Faltas em Linhas de Transmissão Baseada na Teoria das Ondas Viajantes",
-        "id": 268,
-        "url": "http://www.ppgee.eng.ufba.br/main.php?page=noticia&id=268",
-        "date": "2026-08-18T00:00:00"
     }
 ]
