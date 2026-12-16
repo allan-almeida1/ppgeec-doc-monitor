@@ -1,5 +1,17 @@
 [
     {
+        "title": "Edital de Seleção para Alunos Especiais de Mestrado e Doutorado Stricto Sensu 2027.1",
+        "id": 275,
+        "url": "http://www.ppgee.eng.ufba.br/main.php?page=noticia&id=275",
+        "date": "2026-12-16T00:00:00"
+    },
+    {
+        "title": "Disciplinas Oferecidas em  2027.1",
+        "id": 276,
+        "url": "http://www.ppgee.eng.ufba.br/main.php?page=noticia&id=276",
+        "date": "2026-12-16T00:00:00"
+    },
+    {
         "title": "Seleção de Alunos Regulares dos Cursos de Mestrado e Doutorado do Programa de Pós-Graduação em Engenharias Elétrica e de Computação da UFBA para o Semestre 2027.1 – RESULTADO FINAL",
         "id": 274,
         "url": "http://www.ppgee.eng.ufba.br/main.php?page=noticia&id=274",
@@ -16,17 +28,5 @@
         "id": 270,
         "url": "http://www.ppgee.eng.ufba.br/main.php?page=noticia&id=270",
         "date": "2026-11-19T00:00:00"
-    },
-    {
-        "title": "Palestra do Professor Eugênio Castelan (UFSC) - Invariância positiva e controle sob restrições - Técnicas de  projeto via programação linear e bilinear",
-        "id": 272,
-        "url": "http://www.ppgee.eng.ufba.br/main.php?page=noticia&id=272",
-        "date": "2026-11-17T00:00:00"
-    },
-    {
-        "title": "Seminário de Autoavaliação e Planejamento Estratégico do PPGEEC 2026",
-        "id": 271,
-        "url": "http://www.ppgee.eng.ufba.br/main.php?page=noticia&id=271",
-        "date": "2026-11-09T00:00:00"
     }
 ]
